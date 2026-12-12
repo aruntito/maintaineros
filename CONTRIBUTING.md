@@ -67,7 +67,7 @@ docs: clarify local setup
 Co-authored-by: Name <username@users.noreply.github.com>
 ```
 
-Use the email address associated with the co-author's GitHub account so GitHub can attribute the commit correctly. Only add a co-author trailer for someone who actually contributed to the change and agrees to be credited.
+Use the email address associated with the co-author's GitHub account — for privacy, the `ID+username@users.noreply.github.com` address from their GitHub email settings works — so GitHub can attribute the commit correctly. Only add a co-author trailer for someone who actually contributed to the change and agrees to be credited.
 
 ## Review process
 
