@@ -56,6 +56,19 @@ Prefer clear commit messages. Conventional Commits are encouraged:
 - fix: deduplicate webhook deliveries
 - docs: clarify local setup
 
+
+### Co-authored commits
+
+When two or more people genuinely work on a change together, credit every contributor in the commit message with a `Co-authored-by:` trailer for each co-author:
+
+```text
+docs: clarify local setup
+
+Co-authored-by: Name <username@users.noreply.github.com>
+```
+
+Use the email address associated with the co-author's GitHub account — for privacy, the `ID+username@users.noreply.github.com` address from their GitHub email settings works — so GitHub can attribute the commit correctly. Only add a co-author trailer for someone who actually contributed to the change and agrees to be credited.
+
 ## Review process
 
 Maintainers review contributions for correctness, security, maintainability, tests, scope, and consistency with project principles.
